@@ -1,0 +1,6 @@
+[submodule "0/calculator"]
+	path = 0/calculator
+	url = https://github.com/deadplugx/calculator.git
+[submodule "0/shop-list"]
+	path = 0/shop-list
+	url = https://github.com/deadplugx/shop-list.git
